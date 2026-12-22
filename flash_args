@@ -1,0 +1,5 @@
+--flash_mode dio --flash_freq 80m --flash_size detect
+0x0 bootloader.bin
+0x8000 partition-table.bin
+0x10000 ButterBotCtrl-Firmware.bin
+0x2e5000 storage.bin

@@ -1,0 +1,30 @@
+[
+  {
+    "file": "bootloader.bin",
+    "offset": "0x0",
+    "capacity": "0x8000",
+    "bytes": 22368,
+    "sha256": "04BB30493D922239E901DBED340FE1DE1B1B5AC7B075D406AA40F8C73FE76F70"
+  },
+  {
+    "file": "partition-table.bin",
+    "offset": "0x8000",
+    "capacity": "0x1000",
+    "bytes": 3072,
+    "sha256": "202A6B87391BEECBFDE0218C4C42F5803E21283F4DEE9E9D5B8F285DDF59D484"
+  },
+  {
+    "file": "ButterBotCtrl-Firmware.bin",
+    "offset": "0x10000",
+    "capacity": "0x2d5000",
+    "bytes": 2458224,
+    "sha256": "5E2C50BFB9D1DFDA3D94ED61A2E9D4A616F17F4D23013C9C4543BFDE32C51D49"
+  },
+  {
+    "file": "storage.bin",
+    "offset": "0x2e5000",
+    "capacity": "0xfa000",
+    "bytes": 1024000,
+    "sha256": "CD9D497A71A8B754C458301B063E9B2058E172617B34F4E2F4CEB21EF0F88DED"
+  }
+]

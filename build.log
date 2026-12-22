@@ -1,0 +1,270 @@
+Executing action: all (aliases: build)
+Running ninja in directory C:\bbb-controller-build\build
+Executing "ninja all"...
+[1/92] Building CXX object esp-idf/ButterBot-Common/CMakeFiles/__idf_ButterBot-Common.dir/src/Phrases.cpp.obj
+
+[2/92] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/src/CommandFolders/ActivityMode/ActivityMenu.cpp.obj
+
+[3/92] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/src/CommandFolders/Climate/ClimateMenu.cpp.obj
+
+[4/92] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/src/CommandFolders/Commands/CommandsMenu.cpp.obj
+
+[5/92] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/src/CommandFolders/Dice/DiceMenu.cpp.obj
+
+[6/92] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/src/CommandFolders/FacialRecognition/FacialMenu.cpp.obj
+
+[7/92] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/src/CommandFolders/GasModule/GasMenu.cpp.obj
+
+[8/92] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/src/CommandFolders/IntruderDetection/IntruderMenu.cpp.obj
+
+[9/92] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/src/CommandFolders/LED/LEDMenu.cpp.obj
+
+[10/92] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/src/CommandFolders/IR/IRMenu.cpp.obj
+
+[11/92] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/src/CommandFolders/Phone/PhoneMenu.cpp.obj
+
+[12/92] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/src/CommandFolders/VoiceCommands/VoiceMenu.cpp.obj
+
+[13/92] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/src/CommandFolders/VoiceMovement/MovementMenu.cpp.obj
+
+[14/92] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/src/Components/BatteryElement.cpp.obj
+
+[15/92] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/src/Components/HomeWindows/BatteryLowWindow.cpp.obj
+
+[16/92] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/src/Components/ActionElement.cpp.obj
+
+[17/92] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/src/Components/HomeWindow.cpp.obj
+
+[18/92] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/src/Components/HomeWindows/CantMoveWindow.cpp.obj
+
+[19/92] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/src/Components/HomeWindows/ChargingWindow.cpp.obj
+
+[20/92] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/src/Components/HomeWindows/ChargingFullWindow.cpp.obj
+
+[21/92] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/src/Components/HomeWindows/DanceWindow.cpp.obj
+
+[22/92] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/src/Components/HomeWindows/FactWindow.cpp.obj
+
+[23/92] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/src/Components/HomeWindows/GasConfigEndWindow.cpp.obj
+
+C:/bbb-controller-build/main/src/Components/HomeWindows/GasConfigEndWindow.cpp: In member function 'void GasConfigEndWindow::buildUI(GasConfigureEndData)':
+
+C:/bbb-controller-build/main/src/Components/HomeWindows/GasConfigEndWindow.cpp:12:21: warning: comparison is always false due to limited range of data type [-Wtype-limits]
+
+   12 |         if (data.id < 0){
+
+      |             ~~~~~~~~^~~
+
+[24/92] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/src/Components/HomeWindows/EightBallWindow.cpp.obj
+
+[25/92] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/src/Components/HomeWindows/GasConfigStartWindow.cpp.obj
+
+C:/bbb-controller-build/main/src/Components/HomeWindows/GasConfigStartWindow.cpp: In member function 'void GasConfigStartWindow::buildUI(GasConfigureStartData)':
+
+C:/bbb-controller-build/main/src/Components/HomeWindows/GasConfigStartWindow.cpp:12:21: warning: comparison is always false due to limited range of data type [-Wtype-limits]
+
+   12 |         if (data.id < 0){
+
+      |             ~~~~~~~~^~~
+
+[26/92] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/src/Components/HomeWindows/FallWindow.cpp.obj
+
+[27/92] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/src/Components/HomeWindows/FaceDetectWindow.cpp.obj
+
+[28/92] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/src/Components/HomeWindows/FaceForgetWindow.cpp.obj
+
+[29/92] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/src/Components/HomeWindows/DiceRollWindow.cpp.obj
+
+[30/92] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/src/Components/HomeWindows/CurrentTimeWindow.cpp.obj
+
+[31/92] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/src/Components/HomeWindows/GasModuleWindow.cpp.obj
+
+[32/92] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/src/Components/HomeWindows/HoldPopupWindow.cpp.obj
+
+[33/92] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/main.cpp.obj
+
+C:/bbb-controller-build/main/main.cpp: In member function 'virtual void ButterBotController::begin()':
+C:/bbb-controller-build/main/main.cpp:133:22: warning: unused variable 'bt' [-Wunused-variable]
+  133 |                 auto bt = new Bluetooth();
+      |                      ^~
+C:/bbb-controller-build/main/main.cpp:205:34: warning: unused variable 'ap' [-Wunused-variable]
+  205 |                 WiFiAccessPoint* ap = registerPeriphery<WiFiAccessPoint>(wifi);
+      |                                  ^~
+C:/bbb-controller-build/main/main.cpp:213:25: warning: unused variable 'fslvgl' [-Wunused-variable]
+
+  213 |                 FSLVGL* fslvgl = registerService<FSLVGL>('S', themeService->getCache());
+
+      |                         ^~~~~~
+
+[34/92] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/src/Components/HomeWindows/IR_actionWindow.cpp.obj
+
+[35/92] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/src/Components/HomeWindows/IR_forgetAllWindow.cpp.obj
+
+[36/92] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/src/Components/HomeWindows/IR_forgetWindow.cpp.obj
+
+[37/92] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/src/Components/HomeWindows/IR_listWindow.cpp.obj
+
+[38/92] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/src/Components/HomeWindows/IR_trainWindow.cpp.obj
+
+[39/92] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/src/Components/HomeWindows/IntruderDetectionWindow.cpp.obj
+
+[40/92] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/src/Components/HomeWindows/IntruderWindow.cpp.obj
+
+[41/92] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/src/Components/HomeWindows/JokeWindow.cpp.obj
+
+[42/92] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/src/Components/HomeWindows/LEDFasterWindow.cpp.obj
+
+[43/92] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/src/Components/HomeWindows/LEDBreatheWindow.cpp.obj
+
+[44/92] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/src/Components/HomeWindows/LEDSlowerWindow.cpp.obj
+
+[45/92] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/src/Components/HomeWindows/LEDModuleWindow.cpp.obj
+
+[46/92] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/src/Components/HomeWindows/LEDStrobeWindow.cpp.obj
+
+[47/92] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/src/Components/HomeWindows/LEDTurnOffWindow.cpp.obj
+
+[48/92] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/src/Components/HomeWindows/LEDTurnOnWindow.cpp.obj
+
+[49/92] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/src/Components/HomeWindows/MediaControlWindow.cpp.obj
+
+[50/92] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/src/Components/HomeWindows/ModuleChangeWindow.cpp.obj
+
+[51/92] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/src/Components/HomeWindows/PassTheButterWindow.cpp.obj
+
+[52/92] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/src/Components/HomeWindows/ObserveWindow.cpp.obj
+
+[53/92] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/src/Components/HomeWindows/ListenWindow.cpp.obj
+
+[54/92] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/src/Components/HomeWindows/PersonWindow.cpp.obj
+
+[55/92] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/src/Components/HomeWindows/PhoneConnectWindow.cpp.obj
+
+[56/92] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/src/Components/HomeWindows/PhoneListNotifsWindow.cpp.obj
+
+[57/92] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/src/Components/HomeWindows/PhoneNotConnectedWindow.cpp.obj
+
+[58/92] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/src/Components/HomeWindows/PickUpWindow.cpp.obj
+
+[59/92] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/src/Components/HomeWindows/PokeWindow.cpp.obj
+
+[60/92] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/src/Components/HomeWindows/ProfanityWindow.cpp.obj
+
+[61/92] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/src/Components/HomeWindows/RambleWindow.cpp.obj
+
+[62/92] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/src/Components/HomeWindows/SettingsChangeWindow.cpp.obj
+
+[63/92] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/src/Components/HomeWindows/ShakeWindow.cpp.obj
+
+[64/92] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/src/Components/HomeWindows/ShutdownWindow.cpp.obj
+
+[65/92] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/src/Components/HomeWindows/TempHumScaleWindow.cpp.obj
+
+[66/92] Linking C static library esp-idf\ButterBot-Common\libButterBot-Common.a
+
+[67/92] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/src/Components/HomeWindows/WanderWindow.cpp.obj
+
+[68/92] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/src/Components/HomeWindows/UpsideDownWindow.cpp.obj
+
+[69/92] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/src/Components/HomeWindows/WhatsPlayingWindow.cpp.obj
+
+[70/92] C:\WINDOWS\system32\cmd.exe /C "cd /D C:\bbb-controller-build\build\esp-idf\main && C:\Users\mason\.espressif\python_env\idf5.5_py3.13_env\Scripts\python.exe C:/Users/mason/esp/esp-idf-v5.5.3/components/spiffs/spiffsgen.py 0xfa000 C:/bbb-controller-build/spiffs_image C:/bbb-controller-build/build/storage.bin --page-size=256 --obj-name-len=32 --meta-len=4 --use-magic --use-magic-len"
+
+[71/92] Performing build step for 'bootloader'
+
+[1/1] C:\WINDOWS\system32\cmd.exe /C "cd /D C:\bbb-controller-build\build\bootloader\esp-idf\esptool_py && C:\Users\mason\.espressif\python_env\idf5.5_py3.13_env\Scripts\python.exe C:/Users/mason/esp/esp-idf-v5.5.3/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x0 C:/bbb-controller-build/build/bootloader/bootloader.bin"
+
+
+Bootloader binary size 0x5760 bytes. 0x28a0 bytes (32%) free.
+
+
+
+[72/92] No install step for 'bootloader'
+
+[73/92] Completed 'bootloader'
+
+[74/92] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/src/Components/HomeWindows/WhatsThisWindow.cpp.obj
+
+[75/92] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/src/Components/HomeWindows/SummonWindow.cpp.obj
+
+[76/92] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/src/Components/HomeWindows/VoiceControlWindow.cpp.obj
+
+[77/92] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/src/Components/HomeWindows/TempHumModuleWindow.cpp.obj
+
+[78/92] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/src/Components/HomeWindows/YouPassButterWindow.cpp.obj
+
+[79/92] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/src/Util/ActionMenu.cpp.obj
+
+[80/92] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/src/Util/UDPListener.cpp.obj
+
+[81/92] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/src/Services/Com.cpp.obj
+
+[82/92] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/src/Components/TopBar.cpp.obj
+
+[83/92] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/src/Screens/IntroScreen.cpp.obj
+
+[84/92] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/src/Screens/PairingScreen.cpp.obj
+
+[85/92] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/src/Screens/SettingsScreen.cpp.obj
+
+[86/92] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/src/Screens/RCScreen.cpp.obj
+
+In file included from C:/bbb-controller-build/main/src/Screens/RCScreen.cpp:1:
+
+C:/bbb-controller-build/main/src/Screens/RCScreen.h:42:9: warning: missing initializer for member 'lv_image_dsc_t::data' [-Wmissing-field-initializers]
+
+   42 |         };
+
+      |         ^
+
+C:/bbb-controller-build/main/src/Screens/RCScreen.h:42:9: warning: missing initializer for member 'lv_image_dsc_t::reserved' [-Wmissing-field-initializers]
+
+[87/92] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/src/Screens/HomeScreen.cpp.obj
+
+In file included from C:/bbb-controller-build/main/src/Screens/HomeScreen.cpp:68:
+
+C:/bbb-controller-build/main/src/Screens/RCScreen.h:42:9: warning: missing initializer for member 'lv_image_dsc_t::data' [-Wmissing-field-initializers]
+
+   42 |         };
+
+      |         ^
+
+C:/bbb-controller-build/main/src/Screens/RCScreen.h:42:9: warning: missing initializer for member 'lv_image_dsc_t::reserved' [-Wmissing-field-initializers]
+
+[88/92] Linking C static library esp-idf\main\libmain.a
+
+[89/92] Generating esp-idf/esp_system/ld/sections.ld
+
+[90/92] Linking CXX executable ButterBotCtrl-Firmware.elf
+
+[91/92] Generating binary image from built executable
+
+esptool.py v4.14.0
+
+
+Creating esp32s3 image...
+
+
+Merged 3 ELF sections
+
+
+Successfully created esp32s3 image.
+
+
+Generated C:/bbb-controller-build/build/ButterBotCtrl-Firmware.bin
+
+[92/92] C:\WINDOWS\system32\cmd.exe /C "cd /D C:\bbb-controller-build\build\esp-idf\esptool_py && C:\Users\mason\.espressif\python_env\idf5.5_py3.13_env\Scripts\python.exe C:/Users/mason/esp/esp-idf-v5.5.3/components/partition_table/check_sizes.py --offset 0x8000 partition --type app C:/bbb-controller-build/build/partition_table/partition-table.bin C:/bbb-controller-build/build/ButterBotCtrl-Firmware.bin"
+
+ButterBotCtrl-Firmware.bin binary size 0x258270 bytes. Smallest app partition is 0x2d5000 bytes. 0x7cd90 bytes (17%) free.
+
+
+
+
+Project build complete. To flash, run:
+ idf.py flash
+or
+ idf.py -p PORT flash
+or
+ python -m esptool --chip esp32s3 -b 460800 --before default_reset --after hard_reset write_flash --flash_mode dio --flash_size detect --flash_freq 80m 0x0 build\bootloader\bootloader.bin 0x8000 build\partition_table\partition-table.bin 0x10000 build\ButterBotCtrl-Firmware.bin 0x2e5000 build\storage.bin
+or from the "C:\bbb-controller-build\build" directory
+ python -m esptool --chip esp32s3 -b 460800 --before default_reset --after hard_reset write_flash "@flash_args"
