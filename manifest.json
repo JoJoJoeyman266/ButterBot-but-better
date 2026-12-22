@@ -3,28 +3,63 @@
     "file": "bootloader.bin",
     "offset": "0x0",
     "capacity": "0x8000",
-    "bytes": 22368,
-    "sha256": "04BB30493D922239E901DBED340FE1DE1B1B5AC7B075D406AA40F8C73FE76F70"
+    "bytes": 21296,
+    "sha256": "49BDDEF5A5522D8F94198CB1E9971E42FAC73B9A0C969A6EB7950A7EE37E3825"
   },
   {
     "file": "partition-table.bin",
     "offset": "0x8000",
     "capacity": "0x1000",
     "bytes": 3072,
-    "sha256": "202A6B87391BEECBFDE0218C4C42F5803E21283F4DEE9E9D5B8F285DDF59D484"
+    "sha256": "39BF5A1BFFB3E9FD86FE75E81BC301A93D919F21005F31776B5E2DE899F71508"
   },
   {
-    "file": "ButterBotCtrl-Firmware.bin",
+    "file": "ButterBot-Firmware.bin",
     "offset": "0x10000",
-    "capacity": "0x2d5000",
-    "bytes": 2458224,
-    "sha256": "5E2C50BFB9D1DFDA3D94ED61A2E9D4A616F17F4D23013C9C4543BFDE32C51D49"
+    "capacity": "0x8ac000",
+    "bytes": 8662912,
+    "sha256": "11A22A17D816B6B48F27B4F946E15E28A641390BE448CB68B4543CB72215EF9C"
+  },
+  {
+    "file": "srmodels.bin",
+    "offset": "0x8bc000",
+    "capacity": "0x2eb800",
+    "bytes": 3049158,
+    "sha256": "76B1A31B56B290AC8BFA30C0D5683B06EA0C1B3D75EC9E409AB93FB47C54F104"
   },
   {
     "file": "storage.bin",
-    "offset": "0x2e5000",
-    "capacity": "0xfa000",
-    "bytes": 1024000,
-    "sha256": "CD9D497A71A8B754C458301B063E9B2058E172617B34F4E2F4CEB21EF0F88DED"
+    "offset": "0xba8000",
+    "capacity": "0x35000",
+    "bytes": 217088,
+    "sha256": "01819FF2E3FB523A943E598B6DE85CA785DEBAFF122612A9E8C9CA423B308F92"
+  },
+  {
+    "file": "human_face_detect.espdl",
+    "offset": "0xbdd000",
+    "capacity": "0x32000",
+    "bytes": 191248,
+    "sha256": "C4B87339DC26A3D4F1FC6F2C21850E47CA6BCEF019D4A4929572001C46B5DDE1"
+  },
+  {
+    "file": "human_face_feat.espdl",
+    "offset": "0xc0f000",
+    "capacity": "0x13c400",
+    "bytes": 1295168,
+    "sha256": "6DBAB04EE99124E26EE931C8980595829D9133B043695FBF6CE6CA593C772E95"
+  },
+  {
+    "file": "objdet.tflite",
+    "offset": "0xd4c000",
+    "capacity": "0x299000",
+    "bytes": 2718872,
+    "sha256": "418F79B0CBFC879F215AE92D16FCB056DC37452BCA09E3C824E1F5CD4755A70A"
+  },
+  {
+    "file": "butterbot_wakeword.tflite",
+    "offset": "0xfe5000",
+    "capacity": "0x10000",
+    "bytes": 62304,
+    "sha256": "E38D0D879C143AC22F66C7ED1D4F83F406829BEF96AB9F96E23BDDC772A034C8"
   }
 ]

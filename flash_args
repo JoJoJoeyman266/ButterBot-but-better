@@ -1,5 +1,10 @@
---flash_mode dio --flash_freq 80m --flash_size detect
+--flash_mode dio --flash_freq 80m --flash_size 16MB
 0x0 bootloader.bin
 0x8000 partition-table.bin
-0x10000 ButterBotCtrl-Firmware.bin
-0x2e5000 storage.bin
+0x10000 ButterBot-Firmware.bin
+0x8bc000 srmodels.bin
+0xba8000 storage.bin
+0xbdd000 human_face_detect.espdl
+0xc0f000 human_face_feat.espdl
+0xd4c000 objdet.tflite
+0xfe5000 butterbot_wakeword.tflite
